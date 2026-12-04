@@ -1,19 +1,37 @@
-# :earth_americas: GDP dashboard template
+# 수학 장보기
 
-A simple Streamlit app showing the GDP of different countries in the world.
+초등학교 3~4학년을 위한 가상 마트 수학 연습 앱입니다. 닉네임과 남자/여자 어린이 캐릭터를 고른 뒤, 예산 안에서 물건을 고르고 합계를 직접 계산해 확인할 수 있습니다.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gdp-dashboard-template.streamlit.app/)
+## 실행 방법
 
-### How to run it on your own machine
+Codespaces 터미널에서 프로젝트 폴더에 있는지 확인한 다음 앱을 실행하세요.
 
-1. Install the requirements
+```bash
+python -m streamlit run streamlit_app.py
+```
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+필요한 패키지가 설치되어 있지 않을 때만 아래 명령으로 설치하세요.
 
-2. Run the app
+```bash
+python -m pip install -r requirements.txt
+```
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+## 현재 기능
+
+- 닉네임과 직접 그린 두 가지 캐릭터 일러스트 중 하나 선택
+- 미션마다 달라지는 예산 확인
+- 마트 선반에서 과일, 간식, 학용품 상품을 골라 장바구니에 담거나 빼기
+- 상황극이 있는 긴급 장보기 미션 10개를 무작위 순서로 진행
+- 합계를 직접 입력하고 자동 채점
+- 합계가 틀리거나 미션 조건을 놓치면 장바구니를 고쳐 같은 미션에 재도전
+- 미션 완료 시 별점과 칭찬 문구를 받고 다음 미션으로 이동
+- 결과 화면에서 예산 통과/초과, 쓴 돈, 남은 돈 또는 초과 금액 확인
+
+로그인이나 학습 기록 저장은 없습니다. 합계는 계산 연습을 위해 답을 확인하기 전까지 화면에 표시하지 않습니다. 캐릭터는 앱 안에 포함된 SVG 일러스트이고 상품 그림은 이모지로 표현합니다.
+
+## 다음 단계 아이디어
+
+- 덧셈, 뺄셈, 곱셈 난이도 선택
+- 교사가 예산 설정
+- 같은 상품의 수량 조절
+- 오답일 때 계산식 힌트
